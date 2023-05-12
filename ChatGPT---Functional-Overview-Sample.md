@@ -1,12 +1,20 @@
+![ChatGPT Overview](https://github.com/Vinodhcr/sampleworks/blob/main/1681038628chatgpt-icon-logo.png)
+# Overview
+ChatGPT 
+# How to get started
+1. Logon on to [ChatGPT](https://chat.openai.com/)
+![ChatGPT Login Screen](https://github.com/Vinodhcr/sampleworks/blob/main/ChatGPT%20-%20Login%20screen.PNG)
+2. Enter the prompt(Question)
+![ChatGPT Prompt](https://github.com/Vinodhcr/sampleworks/blob/main/ChatGPT%20-%20Prompt.PNG)
+3. Response for the prompt is displayed
+![Response](https://github.com/Vinodhcr/sampleworks/blob/main/ChatGPT%20-%20Response.PNG)
+4. If you are not satisfied with the response click the Regenerate response button
+![ChatGPT Regenerate Response](https://github.com/Vinodhcr/sampleworks/blob/main/ChatGPT%20-%20ReResponse.PNG)
+5. If you satisfied with the response displayed during response generation you can stop generating further
+![ChatGPT Stopgenerating](https://github.com/Vinodhcr/sampleworks/blob/main/ChatGPT%20-%20stopgenerating.PNG)
+6. You can enter a new prompt or reprompt to continue with the dialogue.
+![ChatGPT Reprompt](https://github.com/Vinodhcr/sampleworks/blob/main/ChatGPT%20-%20Reprompt.png)
 
-# ChatGPT Overview
-Here you can find a set of example pages. You can use them as guidance on how to organize your own pages on GitHub.
-# Instructions
-1. Choose the project to document.
-2. Define your target audience.
-3. Define the deliverable you will create for your target audience.
-4. Develop the UA asset.
-5. Publish the UA asset.
 # Templates
 To make your work easier, there are several templates that represent the different information types you can use to write your software documentation.
 When writing your pages, make sure you keep the different types of information clearly separated. This means that you use:
