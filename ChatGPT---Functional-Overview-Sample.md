@@ -15,9 +15,8 @@ ChatGPT is an artificial intelligence chatbot that uses generative AI. It uses n
 6. To resume the dialogue, type a new prompt or reprompt.
 ![ChatGPT Reprompt](https://github.com/Vinodhcr/sampleworks/blob/main/ChatGPT%20-%20Reprompt.png)
 
-# Templates
-To get started with your ChatGPT experience, a few prompts are listed below as reference.
-Feel free to try them out and get acquainted with ChatGPT:
+# Try out!!
+A few prompts are provided below to help you get started with your ChatGPT experience. Feel free to experiment with them and become acquainted with ChatGPT:
 
 | Prompts | Description |
  --- | ---
