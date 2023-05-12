@@ -2,17 +2,17 @@
 # Overview
 ChatGPT is an artificial intelligence chatbot that uses generative AI. It uses natural language processing to generate conversational dialogue that is human-like. Users can provide instructions to receive artificial intelligence (AI)-generated human-like graphics, text, or videos.
 # How to get started
-1. Logon on to [ChatGPT](https://chat.openai.com/)
+1. Log in to [ChatGPT](https://chat.openai.com/)
 ![ChatGPT Login Screen](https://github.com/Vinodhcr/sampleworks/blob/main/ChatGPT%20-%20Login%20screen.PNG)
-2. Enter the prompt(Question)
+2. Enter the prompt
 ![ChatGPT Prompt](https://github.com/Vinodhcr/sampleworks/blob/main/ChatGPT%20-%20Prompt.PNG)
-3. Response for the prompt is displayed
+3. Response for the prompt is provided
 ![Response](https://github.com/Vinodhcr/sampleworks/blob/main/ChatGPT%20-%20Response.PNG)
-4. If you are not satisfied with the response click the Regenerate response button
+4. If you are not satisfied with the response, click the option that says "Regenerate response"
 ![ChatGPT Regenerate Response](https://github.com/Vinodhcr/sampleworks/blob/main/ChatGPT%20-%20ReResponse.PNG)
-5. If you satisfied with the response displayed during response generation you can stop generating further
+5. You can stop creating more responses if you are satisfied with the one that was provided during response generation
 ![ChatGPT Stopgenerating](https://github.com/Vinodhcr/sampleworks/blob/main/ChatGPT%20-%20stopgenerating.PNG)
-6. You can enter a new prompt or reprompt to continue with the dialogue.
+6. To resume the dialogue, type a new prompt or reprompt.
 ![ChatGPT Reprompt](https://github.com/Vinodhcr/sampleworks/blob/main/ChatGPT%20-%20Reprompt.png)
 
 # Templates
