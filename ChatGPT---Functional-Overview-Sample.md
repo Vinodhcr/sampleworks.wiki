@@ -1,4 +1,4 @@
-### Disclaimer: This is a sample content to illustrate technical writing skills in GitHub Wiki. The content writer is not affiliated to OpenAI in any way. This is for example purpose only.
+#### Disclaimer: This is a sample content to illustrate technical writing skills in GitHub Wiki. The content writer is not affiliated to OpenAI in any way. This is for example purpose only.
 
 ![ChatGPT Overview](https://github.com/Vinodhcr/sampleworks/blob/main/1681038628chatgpt-icon-logo.png)
 # Overview
