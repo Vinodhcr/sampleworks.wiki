@@ -1,3 +1,5 @@
+### Disclaimer: This is a sample content to illustrate technical writing skills in GitHub Wiki. The content writer is not affiliated to OpenAI in any way. This is for example purpose only.
+
 ![ChatGPT Overview](https://github.com/Vinodhcr/sampleworks/blob/main/1681038628chatgpt-icon-logo.png)
 # Overview
 ChatGPT is an artificial intelligence chatbot that uses generative AI. It uses natural language processing to generate conversational dialogue that is human-like. Users can provide instructions to receive artificial intelligence (AI)-generated human-like graphics, text, or videos.
